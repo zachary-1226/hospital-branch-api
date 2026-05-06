@@ -1,0 +1,20 @@
+[project]
+name = "hospital-branch-api"
+version = "1.0.0"
+description = "A Multi-Branch Hospital Management API built with FastAPI"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "sqlalchemy>=2.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "alembic>=1.13.0"
+]
+
+[tool.uvicorn]
+app = "app.hospital_api:app"
